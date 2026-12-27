@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"eclipseblade-gametest","version":"1","entrypoints":{"main":["danupon.eclipseblade.test.FakeArmorMod"],"fabric-gametest":["danupon.eclipseblade.test.BladeGameTests","danupon.eclipseblade.test.ElementalGameTests"]}}

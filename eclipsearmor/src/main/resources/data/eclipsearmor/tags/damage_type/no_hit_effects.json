@@ -1,0 +1,7 @@
+{
+	"values": [
+		"minecraft:thorns",
+		"eclipsearmor:fire_nova",
+		{ "id": "eclipseblade:bleeding", "required": false }
+	]
+}

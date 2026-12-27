@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "danupon.elementalwings.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["AbstractContainerScreenAccessor", "ElytraLayerMixin", "FireworkRocketEntityAccessor", "KeyMappingMixin", "LivingEntityRendererInvoker"],
+	"injectors": { "defaultRequire": 1 }
+}

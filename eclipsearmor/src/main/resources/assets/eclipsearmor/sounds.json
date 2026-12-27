@@ -1,0 +1,80 @@
+{
+  "earth_hit": {
+    "subtitle": "subtitles.eclipsearmor.earth_hit",
+    "sounds": [
+      "eclipsearmor:earth_hit"
+    ]
+  },
+  "earth_shield": {
+    "subtitle": "subtitles.eclipsearmor.earth_shield",
+    "sounds": [
+      "eclipsearmor:earth_shield"
+    ]
+  },
+  "water_hit": {
+    "subtitle": "subtitles.eclipsearmor.water_hit",
+    "sounds": [
+      "eclipsearmor:water_hit"
+    ]
+  },
+  "wind_hit": {
+    "subtitle": "subtitles.eclipsearmor.wind_hit",
+    "sounds": [
+      "eclipsearmor:wind_hit"
+    ]
+  },
+  "wind_dodge": {
+    "subtitle": "subtitles.eclipsearmor.wind_dodge",
+    "sounds": [
+      "eclipsearmor:wind_dodge"
+    ]
+  },
+  "fire_hit": {
+    "subtitle": "subtitles.eclipsearmor.fire_hit",
+    "sounds": [
+      "eclipsearmor:fire_hit"
+    ]
+  },
+  "eclipse_hit": {
+    "subtitle": "subtitles.eclipsearmor.eclipse_hit",
+    "sounds": [
+      "eclipsearmor:eclipse_hit"
+    ]
+  },
+  "earth_skill": {
+    "subtitle": "subtitles.eclipsearmor.earth_skill",
+    "sounds": [
+      "eclipsearmor:earth_skill"
+    ]
+  },
+  "water_skill": {
+    "subtitle": "subtitles.eclipsearmor.water_skill",
+    "sounds": [
+      "eclipsearmor:water_skill"
+    ]
+  },
+  "wind_skill": {
+    "subtitle": "subtitles.eclipsearmor.wind_skill",
+    "sounds": [
+      "eclipsearmor:wind_skill"
+    ]
+  },
+  "fire_skill": {
+    "subtitle": "subtitles.eclipsearmor.fire_skill",
+    "sounds": [
+      "eclipsearmor:fire_skill"
+    ]
+  },
+  "eclipse_skill": {
+    "subtitle": "subtitles.eclipsearmor.eclipse_skill",
+    "sounds": [
+      "eclipsearmor:eclipse_skill"
+    ]
+  },
+  "set_equip": {
+    "subtitle": "subtitles.eclipsearmor.set_equip",
+    "sounds": [
+      "eclipsearmor:set_equip"
+    ]
+  }
+}

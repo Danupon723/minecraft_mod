@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"eclipseblade-clienttest","version":"1","environment":"client","entrypoints":{"preLaunch":["danupon.eclipseblade.client.HeadlessCheck"],"client":["danupon.eclipseblade.client.ClientTest"]}}

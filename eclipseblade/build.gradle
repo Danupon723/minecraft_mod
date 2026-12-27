@@ -1,0 +1,147 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	id 'maven-publish'
+}
+
+repositories {
+	// Add repositories to retrieve artifacts from in here.
+	// You should only use this when depending on other mods because
+	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
+	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
+	// for more information about repositories.
+	maven {
+		name = 'TerraformersMC'
+		url = 'https://maven.terraformersmc.com/releases/'
+		content { includeGroup 'com.terraformersmc' }
+	}
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"eclipseblade" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+// Development tests. Neither source set is part of the released jar.
+sourceSets {
+	gametest {
+		compileClasspath += main.compileClasspath + main.output
+		runtimeClasspath += main.runtimeClasspath + main.output
+	}
+	clienttest {
+		compileClasspath += client.compileClasspath + client.output + main.output
+		runtimeClasspath += client.runtimeClasspath + client.output + main.output
+	}
+}
+
+loom {
+	mods {
+		"eclipseblade-gametest" { sourceSet sourceSets.gametest }
+		"eclipseblade-clienttest" { sourceSet sourceSets.clienttest }
+	}
+	runs {
+		// Runs the headless dedicated server with all game tests, then exits.
+		gametest {
+			server()
+			name "Game Tests"
+			source sourceSets.gametest
+			vmArg "-Dfabric-api.gametest"
+			vmArg "-Dfabric-api.gametest.report-file=${layout.buildDirectory.get()}/gametest.xml"
+			runDir "build/run/gametest"
+		}
+		// Creates a flat world, swings the sword and saves screenshots, then exits.
+		clienttest {
+			client()
+			name "Client Test"
+			source sourceSets.clienttest
+			runDir "build/run/clienttest"
+		}
+		// Checks client mixins, models, textures, sounds and texts, and exits before any window is created.
+		clientcheck {
+			client()
+			name "Headless Client Check"
+			source sourceSets.clienttest
+			vmArg "-Declipseblade.check=true"
+			vmArg "-Djava.awt.headless=true"
+			runDir "build/run/clientcheck"
+		}
+		// Same helper, but loops the combo for someone to watch and leaves the window open.
+		demo {
+			client()
+			name "Demo"
+			source sourceSets.clienttest
+			vmArg "-Declipseblade.demo=true"
+			vmArg "-Dfile.encoding=UTF-8"
+			programArgs "--width", "1280", "--height", "720"
+			runDir "build/run/demo"
+		}
+	}
+}
+
+dependencies {
+	// To change the versions see the gradle.properties file
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	// Fabric API. This is technically optional, but you probably want it anyway.
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Only for the config button; not needed at run time.
+	modClientCompileOnly("com.terraformersmc:modmenu:${project.modmenu_version}") { transitive = false }
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = 'UTF-8'
+}
+
+java {
+	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
+	// if it is present.
+	// If you remove this line, sources will not be generated.
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName"}
+	}
+}
+
+// configure the maven publication
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			from components.java
+		}
+	}
+
+	// See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
+	repositories {
+		// Add repositories to publish to here.
+		// Notice: This block does NOT have the same function as the block in the top level.
+		// The repositories here will be used for publishing your artifact, not for
+		// retrieving dependencies.
+	}
+}

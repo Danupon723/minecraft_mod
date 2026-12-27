@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "danupon.eclipsearmor.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["FoodDataMixin", "LivingEntityAccessor", "LivingEntityMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

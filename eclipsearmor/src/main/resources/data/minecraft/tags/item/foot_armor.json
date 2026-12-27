@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "eclipsearmor:earth_boots",
+    "eclipsearmor:water_boots",
+    "eclipsearmor:wind_boots",
+    "eclipsearmor:fire_boots",
+    "eclipsearmor:eclipse_boots"
+  ]
+}

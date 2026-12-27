@@ -1,0 +1,128 @@
+{
+  "eclipse_swing": {
+    "subtitle": "subtitles.eclipseblade.eclipse_swing",
+    "sounds": [
+      "eclipseblade:eclipse_swing"
+    ]
+  },
+  "eclipse_hit": {
+    "subtitle": "subtitles.eclipseblade.eclipse_hit",
+    "sounds": [
+      "eclipseblade:eclipse_hit"
+    ]
+  },
+  "eclipse_wave": {
+    "subtitle": "subtitles.eclipseblade.eclipse_wave",
+    "sounds": [
+      "eclipseblade:eclipse_wave"
+    ]
+  },
+  "earth_swing": {
+    "subtitle": "subtitles.eclipseblade.earth_swing",
+    "sounds": [
+      "eclipseblade:earth_swing"
+    ]
+  },
+  "earth_hit": {
+    "subtitle": "subtitles.eclipseblade.earth_hit",
+    "sounds": [
+      "eclipseblade:earth_hit"
+    ]
+  },
+  "earth_smash": {
+    "subtitle": "subtitles.eclipseblade.earth_smash",
+    "sounds": [
+      "eclipseblade:earth_smash"
+    ]
+  },
+  "earth_skill": {
+    "subtitle": "subtitles.eclipseblade.earth_skill",
+    "sounds": [
+      "eclipseblade:earth_skill"
+    ]
+  },
+  "water_swing": {
+    "subtitle": "subtitles.eclipseblade.water_swing",
+    "sounds": [
+      "eclipseblade:water_swing"
+    ]
+  },
+  "water_hit": {
+    "subtitle": "subtitles.eclipseblade.water_hit",
+    "sounds": [
+      "eclipseblade:water_hit"
+    ]
+  },
+  "water_wave": {
+    "subtitle": "subtitles.eclipseblade.water_wave",
+    "sounds": [
+      "eclipseblade:water_wave"
+    ]
+  },
+  "water_skill": {
+    "subtitle": "subtitles.eclipseblade.water_skill",
+    "sounds": [
+      "eclipseblade:water_skill"
+    ]
+  },
+  "wind_swing": {
+    "subtitle": "subtitles.eclipseblade.wind_swing",
+    "sounds": [
+      "eclipseblade:wind_swing"
+    ]
+  },
+  "wind_hit": {
+    "subtitle": "subtitles.eclipseblade.wind_hit",
+    "sounds": [
+      "eclipseblade:wind_hit"
+    ]
+  },
+  "wind_blades": {
+    "subtitle": "subtitles.eclipseblade.wind_blades",
+    "sounds": [
+      "eclipseblade:wind_blades"
+    ]
+  },
+  "wind_skill": {
+    "subtitle": "subtitles.eclipseblade.wind_skill",
+    "sounds": [
+      "eclipseblade:wind_skill"
+    ]
+  },
+  "fire_swing": {
+    "subtitle": "subtitles.eclipseblade.fire_swing",
+    "sounds": [
+      "eclipseblade:fire_swing"
+    ]
+  },
+  "fire_hit": {
+    "subtitle": "subtitles.eclipseblade.fire_hit",
+    "sounds": [
+      "eclipseblade:fire_hit"
+    ]
+  },
+  "fire_ring": {
+    "subtitle": "subtitles.eclipseblade.fire_ring",
+    "sounds": [
+      "eclipseblade:fire_ring"
+    ]
+  },
+  "fire_skill": {
+    "subtitle": "subtitles.eclipseblade.fire_skill",
+    "sounds": [
+      "eclipseblade:fire_skill"
+    ]
+  },
+  "fire_explode": {
+    "subtitle": "subtitles.eclipseblade.fire_explode",
+    "sounds": [
+      "eclipseblade:fire_explode"
+    ]
+  },
+  "bleed": {
+    "subtitle": "subtitles.eclipseblade.bleed",
+    "sounds": [
+      "eclipseblade:bleed"
+    ]
+  }
+}

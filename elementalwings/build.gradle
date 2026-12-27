@@ -1,0 +1,166 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+repositories {
+	maven {
+		name = 'TerraformersMC'
+		url = 'https://maven.terraformersmc.com/releases/'
+		content { includeGroup 'com.terraformersmc' }
+	}
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"elementalwings" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+// Test-only code. None of it goes into the released jar.
+sourceSets {
+	gametest {
+		compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+		runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+	}
+	clienttest {
+		compileClasspath += sourceSets.client.compileClasspath + sourceSets.client.output + sourceSets.main.output
+		runtimeClasspath += sourceSets.client.runtimeClasspath + sourceSets.client.output + sourceSets.main.output
+	}
+}
+
+sourceSets.test {
+	compileClasspath += sourceSets.client.compileClasspath + sourceSets.client.output
+	runtimeClasspath += sourceSets.client.runtimeClasspath + sourceSets.client.output
+}
+
+test {
+	useJUnitPlatform()
+	def dir = layout.buildDirectory.dir("run/test").get().asFile
+	doFirst { dir.mkdirs() }
+	workingDir = dir
+	testLogging { events "passed", "failed", "skipped"; exceptionFormat = "full" }
+}
+
+// Optional: ./gradlew runGametest -PwithArmor=<path to the eclipsearmor jar>
+def armorJar = providers.gradleProperty("withArmor").getOrNull()
+
+loom {
+	mods {
+		"elementalwings-gametest" { sourceSet sourceSets.gametest }
+		"elementalwings-clienttest" { sourceSet sourceSets.clienttest }
+	}
+	runs {
+		// Headless dedicated-server gametests (no client classes on the classpath).
+		gametest {
+			server()
+			name "Game Test"
+			source sourceSets.gametest
+			vmArg "-Dfabric-api.gametest"
+			vmArg "-Dfabric-api.gametest.report-file=${layout.buildDirectory.file("gametest-report.xml").get().asFile}"
+			vmArg "-Xmx1500m"
+			runDir "run/gametest"
+			ideConfigGenerated false
+		}
+		// Opens a real client, wears and flies every pair, saves screenshots, exits.
+		screenshots {
+			client()
+			name "Screenshots"
+			source sourceSets.clienttest
+			vmArg "-Xmx2g"
+			programArgs "--width", "1280", "--height", "720", "--username", "WingTester"
+			runDir "run/screenshots"
+			ideConfigGenerated false
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Optional at runtime: only the config button in Mod Menu uses it.
+	modClientCompileOnly("com.terraformersmc:modmenu:${project.modmenu_version}") { transitive = false }
+
+	productionRuntimeMods "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Client unit tests, run inside Fabric's class loader (mixins applied) but without a window.
+	testImplementation "net.fabricmc:fabric-loader-junit:${project.loader_version}"
+
+	if (armorJar != null) {
+		modLocalRuntime files(armorJar)
+	}
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = "UTF-8"
+}
+
+java {
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName"}
+	}
+}
+
+// Runs the real, remapped jar outside the development environment, on a headless gametest server.
+// Optional: ./gradlew prodGametest "-PwithMods=<jar>;<jar>"
+tasks.register("gametestJar", Jar) {
+	from sourceSets.gametest.output
+	archiveClassifier = "gametest-dev"
+	destinationDirectory = layout.buildDirectory.dir("devlibs")
+}
+
+tasks.register("remapGametestJar", net.fabricmc.loom.task.RemapJarTask) {
+	inputFile = tasks.named("gametestJar").flatMap { it.archiveFile }
+	classpath.from(sourceSets.gametest.compileClasspath)
+	addNestedDependencies = false
+	archiveClassifier = "gametest"
+	destinationDirectory = layout.buildDirectory.dir("devlibs")
+}
+
+def withMods = (providers.gradleProperty("withMods").getOrNull() ?: "").split(";").findAll { it }
+
+tasks.register("prodGametest", net.fabricmc.loom.task.prod.ServerProductionRunTask) {
+	mods.from(tasks.named("remapGametestJar"))
+	withMods.each { mods.from(file(it)) }
+	installerVersion = "1.1.1"
+	loaderVersion = project.loader_version
+	minecraftVersion = project.minecraft_version
+	jvmArgs.add("-Dfabric-api.gametest")
+	runDir = file("run/prodserver")
+}
+
+// The normal dedicated server. Without an accepted EULA it stops by itself after loading the mods.
+tasks.register("prodServer", net.fabricmc.loom.task.prod.ServerProductionRunTask) {
+	withMods.each { mods.from(file(it)) }
+	installerVersion = "1.1.1"
+	loaderVersion = project.loader_version
+	minecraftVersion = project.minecraft_version
+	runDir = file("run/prodserver-plain")
+}

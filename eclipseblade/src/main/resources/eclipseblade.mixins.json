@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "danupon.eclipseblade.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["LivingEntityAccessor", "LivingEntityMixin", "PlayerMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

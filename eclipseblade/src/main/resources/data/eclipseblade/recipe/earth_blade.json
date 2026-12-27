@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C ",
+    "SNS",
+    "GBG"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:emerald_block"
+    },
+    "S": {
+      "item": "minecraft:mossy_cobblestone"
+    },
+    "N": {
+      "item": "minecraft:netherite_sword"
+    },
+    "G": {
+      "item": "minecraft:copper_block"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "eclipseblade:earth_blade",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "eclipsearmor:earth_helmet",
+    "eclipsearmor:water_helmet",
+    "eclipsearmor:wind_helmet",
+    "eclipsearmor:fire_helmet",
+    "eclipsearmor:eclipse_helmet"
+  ]
+}

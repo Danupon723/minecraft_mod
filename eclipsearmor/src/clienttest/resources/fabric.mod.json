@@ -1,0 +1,9 @@
+{
+	"schemaVersion": 1,
+	"id": "eclipsearmor-clienttest",
+	"version": "1.0.0",
+	"name": "Eclipse Armor screenshots",
+	"environment": "client",
+	"entrypoints": { "client": ["danupon.eclipsearmor.shots.ScreenshotDriver"] },
+	"depends": { "eclipsearmor": "*" }
+}

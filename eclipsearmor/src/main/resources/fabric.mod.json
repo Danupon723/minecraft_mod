@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "eclipsearmor",
+	"version": "${version}",
+	"name": "Eclipse Armor",
+	"description": "Five elemental armor sets (earth, water, wind, fire, eclipse) with bonus health, hit effects and an active skill.",
+	"authors": ["Danupon"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["danupon.eclipsearmor.EclipseArmor"],
+		"client": ["danupon.eclipsearmor.client.EclipseArmorClient"],
+		"modmenu": ["danupon.eclipsearmor.client.ModMenuIntegration"]
+	},
+	"mixins": [
+		"eclipsearmor.mixins.json",
+		{ "config": "eclipsearmor.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"eclipseblade": "*",
+		"modmenu": "*"
+	}
+}

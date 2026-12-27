@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "eclipsearmor:earth_leggings",
+    "eclipsearmor:water_leggings",
+    "eclipsearmor:wind_leggings",
+    "eclipsearmor:fire_leggings",
+    "eclipsearmor:eclipse_leggings"
+  ]
+}

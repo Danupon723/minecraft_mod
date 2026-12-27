@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C ",
+    "MNM",
+    "GMG"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:echo_shard"
+    },
+    "M": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "N": {
+      "item": "minecraft:netherite_helmet"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "id": "eclipsearmor:eclipse_helmet",
+    "count": 1
+  }
+}

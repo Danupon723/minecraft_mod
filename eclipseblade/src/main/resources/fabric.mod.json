@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "eclipseblade",
+	"version": "${version}",
+	"name": "Eclipse Blade",
+	"description": "The Eclipse Blade and four elemental swords, with a 3-hit combo, finishers and right-click skills.",
+	"authors": ["Danupon"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["danupon.eclipseblade.EclipseBlade"],
+		"client": ["danupon.eclipseblade.client.EclipseBladeClient"],
+		"modmenu": ["danupon.eclipseblade.client.ModMenuIntegration"]
+	},
+	"mixins": [
+		"eclipseblade.mixins.json",
+		{ "config": "eclipseblade.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

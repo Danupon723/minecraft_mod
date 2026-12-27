@@ -1,0 +1,11 @@
+{
+	"schemaVersion": 1,
+	"id": "eclipsearmor-gametest",
+	"version": "1.0.0",
+	"name": "Eclipse Armor game tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["danupon.eclipsearmor.test.EclipseArmorTests"]
+	},
+	"depends": { "eclipsearmor": "*" }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C ",
+    "SNS",
+    "GBG"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:magma_block"
+    },
+    "S": {
+      "item": "minecraft:fire_charge"
+    },
+    "N": {
+      "item": "minecraft:netherite_sword"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "eclipseblade:fire_blade",
+    "count": 1
+  }
+}

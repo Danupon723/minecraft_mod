@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "eclipsearmor:earth_chestplate",
+    "eclipsearmor:water_chestplate",
+    "eclipsearmor:wind_chestplate",
+    "eclipsearmor:fire_chestplate",
+    "eclipsearmor:eclipse_chestplate"
+  ]
+}

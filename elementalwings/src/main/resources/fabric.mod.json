@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "elementalwings",
+	"version": "${version}",
+	"name": "Elemental Wings",
+	"description": "Earth, water, wind and fire wings for your back slot. They glide like an elytra and leave a trail in the colours of their element.",
+	"authors": ["Danupon"],
+	"license": "MIT",
+	"environment": "*",
+	"icon": "assets/elementalwings/textures/item/fire_wings.png",
+	"entrypoints": {
+		"main": ["danupon.elementalwings.ElementalWings"],
+		"client": ["danupon.elementalwings.client.ElementalWingsClient"],
+		"modmenu": ["danupon.elementalwings.client.ModMenuIntegration"]
+	},
+	"mixins": [
+		"elementalwings.mixins.json",
+		{ "config": "elementalwings.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": ">=0.116.0"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
