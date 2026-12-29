@@ -1,0 +1,158 @@
+{
+ "eclipse_draw": {
+  "subtitle": "subtitles.elementalbows.eclipse_draw",
+  "sounds": [
+   "elementalbows:eclipse_draw"
+  ]
+ },
+ "eclipse_shoot": {
+  "subtitle": "subtitles.elementalbows.eclipse_shoot",
+  "sounds": [
+   "elementalbows:eclipse_shoot"
+  ]
+ },
+ "eclipse_hit": {
+  "subtitle": "subtitles.elementalbows.eclipse_hit",
+  "sounds": [
+   "elementalbows:eclipse_hit"
+  ]
+ },
+ "eclipse_skill": {
+  "subtitle": "subtitles.elementalbows.eclipse_skill",
+  "sounds": [
+   "elementalbows:eclipse_skill"
+  ]
+ },
+ "eclipse_impact": {
+  "subtitle": "subtitles.elementalbows.eclipse_impact",
+  "sounds": [
+   "elementalbows:eclipse_impact"
+  ]
+ },
+ "earth_draw": {
+  "subtitle": "subtitles.elementalbows.earth_draw",
+  "sounds": [
+   "elementalbows:earth_draw"
+  ]
+ },
+ "earth_shoot": {
+  "subtitle": "subtitles.elementalbows.earth_shoot",
+  "sounds": [
+   "elementalbows:earth_shoot"
+  ]
+ },
+ "earth_hit": {
+  "subtitle": "subtitles.elementalbows.earth_hit",
+  "sounds": [
+   "elementalbows:earth_hit"
+  ]
+ },
+ "earth_skill": {
+  "subtitle": "subtitles.elementalbows.earth_skill",
+  "sounds": [
+   "elementalbows:earth_skill"
+  ]
+ },
+ "earth_impact": {
+  "subtitle": "subtitles.elementalbows.earth_impact",
+  "sounds": [
+   "elementalbows:earth_impact"
+  ]
+ },
+ "water_draw": {
+  "subtitle": "subtitles.elementalbows.water_draw",
+  "sounds": [
+   "elementalbows:water_draw"
+  ]
+ },
+ "water_shoot": {
+  "subtitle": "subtitles.elementalbows.water_shoot",
+  "sounds": [
+   "elementalbows:water_shoot"
+  ]
+ },
+ "water_hit": {
+  "subtitle": "subtitles.elementalbows.water_hit",
+  "sounds": [
+   "elementalbows:water_hit"
+  ]
+ },
+ "water_skill": {
+  "subtitle": "subtitles.elementalbows.water_skill",
+  "sounds": [
+   "elementalbows:water_skill"
+  ]
+ },
+ "water_impact": {
+  "subtitle": "subtitles.elementalbows.water_impact",
+  "sounds": [
+   "elementalbows:water_impact"
+  ]
+ },
+ "wind_draw": {
+  "subtitle": "subtitles.elementalbows.wind_draw",
+  "sounds": [
+   "elementalbows:wind_draw"
+  ]
+ },
+ "wind_shoot": {
+  "subtitle": "subtitles.elementalbows.wind_shoot",
+  "sounds": [
+   "elementalbows:wind_shoot"
+  ]
+ },
+ "wind_hit": {
+  "subtitle": "subtitles.elementalbows.wind_hit",
+  "sounds": [
+   "elementalbows:wind_hit"
+  ]
+ },
+ "wind_skill": {
+  "subtitle": "subtitles.elementalbows.wind_skill",
+  "sounds": [
+   "elementalbows:wind_skill"
+  ]
+ },
+ "wind_impact": {
+  "subtitle": "subtitles.elementalbows.wind_impact",
+  "sounds": [
+   "elementalbows:wind_impact"
+  ]
+ },
+ "fire_draw": {
+  "subtitle": "subtitles.elementalbows.fire_draw",
+  "sounds": [
+   "elementalbows:fire_draw"
+  ]
+ },
+ "fire_shoot": {
+  "subtitle": "subtitles.elementalbows.fire_shoot",
+  "sounds": [
+   "elementalbows:fire_shoot"
+  ]
+ },
+ "fire_hit": {
+  "subtitle": "subtitles.elementalbows.fire_hit",
+  "sounds": [
+   "elementalbows:fire_hit"
+  ]
+ },
+ "fire_skill": {
+  "subtitle": "subtitles.elementalbows.fire_skill",
+  "sounds": [
+   "elementalbows:fire_skill"
+  ]
+ },
+ "fire_impact": {
+  "subtitle": "subtitles.elementalbows.fire_impact",
+  "sounds": [
+   "elementalbows:fire_impact"
+  ]
+ },
+ "full_draw": {
+  "subtitle": "subtitles.elementalbows.full_draw",
+  "sounds": [
+   "elementalbows:full_draw"
+  ]
+ }
+}

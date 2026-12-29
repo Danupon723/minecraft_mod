@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " C ",
+  "SNS",
+  "GIG"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:wind_charge"
+  },
+  "S": {
+   "item": "minecraft:feather"
+  },
+  "N": {
+   "item": "minecraft:bow"
+  },
+  "G": {
+   "item": "minecraft:quartz_block"
+  },
+  "I": {
+   "item": "minecraft:netherite_ingot"
+  }
+ },
+ "result": {
+  "id": "elementalbows:wind_bow",
+  "count": 1
+ }
+}

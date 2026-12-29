@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "eclipsetools-gametest",
+  "version": "1.0.0",
+  "name": "Eclipse Tools game tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "danupon.eclipsetools.test.EclipseToolsTests"
+    ]
+  },
+  "depends": {
+    "eclipsetools": "*"
+  }
+}

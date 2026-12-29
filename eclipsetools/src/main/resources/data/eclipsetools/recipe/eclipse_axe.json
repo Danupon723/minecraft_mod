@@ -1,0 +1,30 @@
+{
+  "type": "eclipsetools:shaped_keep_enchantments",
+  "category": "equipment",
+  "pattern": [
+    " E ",
+    "ANA",
+    "GBG"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "N": {
+      "item": "minecraft:netherite_axe"
+    }
+  },
+  "result": {
+    "id": "eclipsetools:eclipse_axe",
+    "count": 1
+  }
+}

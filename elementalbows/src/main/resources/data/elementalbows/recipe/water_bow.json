@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " C ",
+  "SNS",
+  "GIG"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:heart_of_the_sea"
+  },
+  "S": {
+   "item": "minecraft:prismarine_shard"
+  },
+  "N": {
+   "item": "minecraft:bow"
+  },
+  "G": {
+   "item": "minecraft:lapis_block"
+  },
+  "I": {
+   "item": "minecraft:netherite_ingot"
+  }
+ },
+ "result": {
+  "id": "elementalbows:water_bow",
+  "count": 1
+ }
+}

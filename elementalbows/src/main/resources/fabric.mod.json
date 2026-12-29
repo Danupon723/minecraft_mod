@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "elementalbows",
+	"version": "${version}",
+	"name": "Elemental Bows",
+	"description": "Five bows: eclipse, earth, water, wind and fire. Each has its own arrows, hit effect and skill (sneak and release at full draw).",
+	"authors": ["Danupon"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["danupon.elementalbows.ElementalBows"],
+		"client": ["danupon.elementalbows.client.ElementalBowsClient"],
+		"modmenu": ["danupon.elementalbows.client.ModMenuIntegration"]
+	},
+	"mixins": [
+		"elementalbows.mixins.json",
+		{ "config": "elementalbows.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"eclipseblade": "*",
+		"eclipsearmor": "*"
+	}
+}

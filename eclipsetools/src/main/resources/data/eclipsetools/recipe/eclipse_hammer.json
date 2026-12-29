@@ -1,0 +1,33 @@
+{
+  "type": "eclipsetools:shaped_keep_enchantments",
+  "category": "equipment",
+  "pattern": [
+    "OEO",
+    "GNG",
+    "ABA"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "N": {
+      "item": "minecraft:netherite_pickaxe"
+    }
+  },
+  "result": {
+    "id": "eclipsetools:eclipse_hammer",
+    "count": 1
+  }
+}

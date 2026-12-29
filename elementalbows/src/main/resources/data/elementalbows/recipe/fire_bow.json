@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " C ",
+  "SNS",
+  "GIG"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:magma_block"
+  },
+  "S": {
+   "item": "minecraft:fire_charge"
+  },
+  "N": {
+   "item": "minecraft:bow"
+  },
+  "G": {
+   "item": "minecraft:gold_block"
+  },
+  "I": {
+   "item": "minecraft:netherite_ingot"
+  }
+ },
+ "result": {
+  "id": "elementalbows:fire_bow",
+  "count": 1
+ }
+}

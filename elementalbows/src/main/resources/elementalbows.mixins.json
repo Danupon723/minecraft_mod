@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "danupon.elementalbows.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["AbstractArrowInvoker", "LivingEntityAccessor"],
+	"injectors": { "defaultRequire": 1 }
+}

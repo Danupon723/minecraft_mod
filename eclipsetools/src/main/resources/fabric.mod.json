@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "eclipsetools",
+  "version": "${version}",
+  "name": "Eclipse Tools",
+  "description": "Five eclipse tools with abilities: ore sight pickaxe, tree felling axe, column shovel, 3x3 hoe and 3x3 hammer.",
+  "authors": [
+    "Danupon"
+  ],
+  "license": "MIT",
+  "icon": "assets/eclipsetools/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "danupon.eclipsetools.EclipseTools"
+    ],
+    "client": [
+      "danupon.eclipsetools.client.EclipseToolsClient"
+    ],
+    "modmenu": [
+      "danupon.eclipsetools.client.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "eclipsetools.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

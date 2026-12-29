@@ -1,0 +1,44 @@
+{
+  "ore_sight": {
+    "subtitle": "subtitles.eclipsetools.ore_sight",
+    "sounds": [
+      "eclipsetools:ore_sight"
+    ]
+  },
+  "tree_fell": {
+    "subtitle": "subtitles.eclipsetools.tree_fell",
+    "sounds": [
+      "eclipsetools:tree_fell"
+    ]
+  },
+  "scoop": {
+    "subtitle": "subtitles.eclipsetools.scoop",
+    "sounds": [
+      "eclipsetools:scoop"
+    ]
+  },
+  "till": {
+    "subtitle": "subtitles.eclipsetools.till",
+    "sounds": [
+      "eclipsetools:till"
+    ]
+  },
+  "harvest": {
+    "subtitle": "subtitles.eclipsetools.harvest",
+    "sounds": [
+      "eclipsetools:harvest"
+    ]
+  },
+  "hammer_smash": {
+    "subtitle": "subtitles.eclipsetools.hammer_smash",
+    "sounds": [
+      "eclipsetools:hammer_smash"
+    ]
+  },
+  "crystal_hit": {
+    "subtitle": "subtitles.eclipsetools.crystal_hit",
+    "sounds": [
+      "eclipsetools:crystal_hit"
+    ]
+  }
+}
